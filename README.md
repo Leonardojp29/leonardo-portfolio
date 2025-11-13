@@ -36,5 +36,91 @@ Este es mi portafolio personal, desarrollado con **Next.js 14+**, donde muestro 
 
 ---
 
-## 📁 Estructura general del proyecto
 
+---
+
+## 🚀 Cómo correr el proyecto
+
+### Requisitos previos
+- Node.js 18+  
+- npm, yarn, pnpm o bun  
+
+### Pasos
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/tu-usuario/portfolio.git
+   cd portfolio
+
+2. **Instalar dependencias:**
+npm install
+# o
+yarn install
+
+3. **Levantar el entorno de Desarrollo:**
+npm run dev
+
+4. **Abrir en el navegador:**
+http://localhost:3000
+
+---
+
+### Scripts principales
+
+```bash
+# Desarrollo con Turbopack
+npm run dev
+
+# Compilación para producción
+npm run build
+
+# Servidor de producción
+npm run start
+
+# Linting
+npm run lint
+
+```
+### Personalización
+
+1. Datos personales y experiencia
+
+```bash
+# Edita el archivo src/data/profile.ts:
+
+export const experiences = [
+  // Tu experiencia laboral
+];
+
+export const skills = [
+  // Tus habilidades técnicas
+];
+
+```
+2. Proyectos
+
+En src/data/projects.ts puedes agregar o modificar los proyectos que aparecen en el portfolio.
+
+3. SEO y metadata
+
+Actualiza src/app/layout.tsx:
+
+export const metadata: Metadata = {
+  title: "Leonardo Jurado - Desarrollador Backend",
+  description: "Portafolio personal y proyectos de Leonardo Jurado",
+};
+
+4. Tema y estilos
+
+Puedes modificar colores y configuraciones en:
+
+- tailwind.config.ts
+- src/app/globals.css
+
+
+### 📞 Contacto
+
+**Leonardo Jurado**  
+📧 [leojuradop@gmail.com](mailto:leojuradop@gmail.com)  
+💼 [LinkedIn](www.linkedin.com/in/leonardojuradop)  
+🐙 [GitHub](https://github.com/Leonardojp29)
