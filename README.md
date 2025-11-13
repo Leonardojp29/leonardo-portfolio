@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Portfolio Personal - Leonardo Jurado
 
-## Getting Started
+Este es mi portafolio personal, desarrollado con **Next.js 14+**, donde muestro parte de mi experiencia como **desarrollador backend**, principalmente trabajando con **PHP/Laravel**, **AWS** e infraestructura en la nube.  
 
-First, run the development server:
+![Vista previa del portfolio]()
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Lo que incluye
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **🎨 Diseño moderno:** interfaz limpia y profesional, con transiciones suaves  
+- **📱 Totalmente responsive:** se adapta a cualquier dispositivo  
+- **⚡ Rápido y optimizado:** buen rendimiento y preparado para SEO  
+- **🌙 Modo oscuro:** conmutador entre tema claro y oscuro  
+- **🚀 Construido con Next.js 14+:** usando App Router y Server Components  
+- **💨 Estilos con Tailwind CSS:** enfoque moderno y mantenible  
+- **🎭 Animaciones:** integradas con Framer Motion  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tecnologías usadas
 
-To learn more about Next.js, take a look at the following resources:
+### Frontend
+- **Framework:** Next.js 14+  
+- **Lenguaje:** TypeScript  
+- **Estilos:** Tailwind CSS  
+- **Animaciones:** Framer Motion  
+- **Iconos:** Lucide React  
+- **Arquitectura:** componentes modulares reutilizables  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Herramientas de desarrollo
+- **Linting:** ESLint  
+- **Formateo:** Prettier  
+- **Control de versiones:** Git  
+- **Deployment:** Vercel  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 📁 Estructura general del proyecto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
