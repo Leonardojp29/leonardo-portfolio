@@ -122,5 +122,5 @@ Puedes modificar colores y configuraciones en:
 
 **Leonardo Jurado**  
 📧 [leojuradop@gmail.com](mailto:leojuradop@gmail.com)  
-💼 [LinkedIn](www.linkedin.com/in/leonardojuradop)  
+💼 [LinkedIn](https://www.linkedin.com/in/leonardojuradop)  
 🐙 [GitHub](https://github.com/Leonardojp29)
